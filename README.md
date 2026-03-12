@@ -32,4 +32,39 @@ The system retrieves relevant text chunks from the document and uses a language 
 
 ## Installation
 
+pip install langchain
+pip install langchain-community
+pip install langchain-text-splitters
+pip install faiss-cpu
+pip install pypdf
+pip install sentence-transformers
+pip install transformers
+
+
+## Usage
+
+1. Upload a PDF document
+2. Run the notebook
+3. Ask questions related to the document
+
+
+## Future Improvements
+
+- Multi-document support
+- Chat interface
+- Streamlit deployment
+- Advanced RAG pipeline
+
+## requirements.txt
+
+langchain
+langchain-community
+langchain-text-splitters
+faiss-cpu
+pypdf
+sentence-transformers
+transformers
+
+
+
 Install required libraries:
